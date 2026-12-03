@@ -6,7 +6,8 @@ codespa=cod.strip()
 codmayus=cod.upper()
 codminus=cod.lower()
 codcarac=len(codespa)
-codguines=cod.count("_")
+codguines=cod.count("-")
+"""codigo=codigo.replace("-","*")""" 
 codpala=codminus.find("tec")
 codfinaliz=cod.endswith("25")
 print("el código en mayúsculas es:",codmayus,)
@@ -17,7 +18,8 @@ if codpala != -1:
     print("el código si que contiene tec")
 else:
     print("el código no que contiene tec")
-if codfinaliz==True:
+"""cod[-2:]=="25"""
+if cod.endswith("25"):
     print("colección25: si ")
 else:
     print("colección25: no")
